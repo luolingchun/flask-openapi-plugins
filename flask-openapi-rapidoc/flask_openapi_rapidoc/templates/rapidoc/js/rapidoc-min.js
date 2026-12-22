@@ -1,6 +1,6 @@
 /*!
  * @license
- * rapidoc v15.2.1
+ * rapidoc v15.3.0
  * (c) 2026 Mrinmoy Majumdar <mrin9@yahoo.com>
  * SPDX-License-Identifier: MIT
  * Bundled third-party code and its licenses: rapidoc-min.js.LICENSE.txt
