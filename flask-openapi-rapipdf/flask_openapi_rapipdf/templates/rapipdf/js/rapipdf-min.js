@@ -1,6 +1,6 @@
 /*!
  * @license
- * rapipdf v4.0.0
+ * rapipdf v4.0.1
  * (c) 2026 Mrinmoy Majumdar <mrin9@yahoo.com>
  * SPDX-License-Identifier: MIT
  * Bundled third-party code and its licenses: rapipdf-min.js.LICENSE.txt
